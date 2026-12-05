@@ -18,9 +18,9 @@ permissions:
   attestations: write
 
 env:
-  GORELEASER_VERSION: v2.20.0
-  SYFT_VERSION: v1.57.0
-  TRIVY_VERSION: v0.76.2
+  GORELEASER_VERSION: v2.20.4
+  SYFT_VERSION: v1.57.2
+  TRIVY_VERSION: v0.77.0
 
 jobs:
   binaries:
